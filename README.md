@@ -38,3 +38,28 @@ Each hand contains 13 cards. Each card is represented as two characters:
 - Second character: suit (`S`=Spades, `H`=Hearts, `D`=Diamonds, `C`=Clubs)
 
 Example input:
+
+1
+AS KS QH JD TC 9C 8H 7D 6S 5H 4C 3D 2C
+
+## Bidding Logic
+
+| Condition | Response |
+|-----------|----------|
+| <13 total points, balanced | PASS |
+| 15–17 HCP, balanced | 1NT |
+| 20–21 HCP, balanced | 2NT |
+| 22+ HCP | 2 CLUBS |
+| 5+ Spades | 1 SPADES |
+| 5+ Hearts | 1 HEARTS |
+| 4+ Diamonds | 1 DIAMONDS |
+| Otherwise | 1 CLUBS |
+
+## Technologies
+
+- C (C99)
+- Standard I/O & File I/O (`stdio.h`, `stdbool.h`)
+
+## Context
+
+University assignment — Introduction to Programming (2024)
